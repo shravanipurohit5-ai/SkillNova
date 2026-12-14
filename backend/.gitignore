@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+# Local RAG storage: uploaded documents + FAISS index (never committed)
+data/rag/
+# Local SQLite database (user accounts) — never committed
+data/skillnova.db*
